@@ -1,9 +1,12 @@
-package expert001_01;
+package io.github.yuyeol3.spring_explore;
 
 public class Car {
     Tire tire;
 
-    public Car(Tire tire) {
+    public Car() {
+    }
+
+    public void setTire(Tire tire) {
         this.tire = tire;
     }
 

@@ -1,4 +1,4 @@
-package expert001_01;
+package io.github.yuyeol3.spring_explore;
 
 public class AmericaTire implements Tire {
     public String getBrand() {

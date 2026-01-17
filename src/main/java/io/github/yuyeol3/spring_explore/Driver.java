@@ -8,8 +8,6 @@ public class Driver {
         ApplicationContext context = new ClassPathXmlApplicationContext("beans.xml");
 
         Car car = context.getBean("car", Car.class);
-        Tire tire = context.getBean("tire", Tire.class);
-        car.setTire(tire);
         System.out.println(car.getTireBrand());
     }
 }
